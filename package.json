@@ -1,0 +1,21 @@
+{
+  "name": "sensor-server",
+  "version": "1.0.0",
+  "description": "Minimal sensor backend for uni-app frontend and Render Web Service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "websocket",
+    "render",
+    "sensor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.1"
+  }
+}
